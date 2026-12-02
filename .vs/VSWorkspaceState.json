@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\core",
+    "\\src\\core\\types",
+    "\\src\\core\\utils",
+    "\\src\\decorators",
+    "\\src\\endpoints",
+    "\\src\\endpoints\\event"
+  ],
+  "PreviewInSolutionExplorer": false
+}

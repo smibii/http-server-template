@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "module": "node16",
+    "esModuleInterop": true,
+    "target": "es6",
+    "noImplicitAny": true,
+    "moduleResolution": "node16",
+    "sourceMap": true,
+    "rootDir": ".",
+    "outDir": "build/src",
+    "baseUrl": ".",
+    "ignoreDeprecations": "6.0",
+    "paths": {
+      "*": [
+        "node_modules/*",
+        "src/*",
+      ]
+    }
+  },
+  "include": [
+    "src/**/*",
+  ]
+}
